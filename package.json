@@ -44,7 +44,7 @@
     "resend": "^6.38.1",
     "sharp": "^0.34.5",
     "sonner": "^1.7.4",
-    "stripe": "^20.3.1",
+    "stripe": "^23.4.0",
     "tailwind-merge": "^2.3.0",
     "tailwindcss-animate": "^1.0.7",
     "uploadthing": "^6.12.0",
